@@ -6,7 +6,7 @@ import torch
 from torch import nn
 from torch.nn.utils.parametrizations import weight_norm
 
-from src.models.univnet.alias_free_torch import DownSample1d, UpSample1d
+from resemble_enhance_inference.models.univnet.alias_free_torch import DownSample1d, UpSample1d
 
 
 class SnakeBeta(nn.Module):

@@ -3,8 +3,8 @@ import torch.nn.functional as F
 from torch import Tensor, nn
 from torch.nn.utils.parametrizations import weight_norm
 
-from src.hparams import HParamsEnhancer
-from src.models.univnet.mrstft import get_stft_cfgs
+from resemble_enhance_inference.hparams import HParamsEnhancer
+from resemble_enhance_inference.models.univnet.mrstft import get_stft_cfgs
 
 
 class PeriodNetwork(nn.Module):

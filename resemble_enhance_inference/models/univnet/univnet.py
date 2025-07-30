@@ -4,9 +4,9 @@ import torch.nn.functional as F
 from torch import Tensor, nn
 from torch.nn.utils.parametrizations import weight_norm
 
-from src.hparams import HParamsEnhancer
-from src.models.univnet.lvcnet import LVCBlock
-from src.models.univnet.mrstft import MRSTFTLoss
+from resemble_enhance_inference.hparams import HParamsEnhancer
+from resemble_enhance_inference.models.univnet.lvcnet import LVCBlock
+from resemble_enhance_inference.models.univnet.mrstft import MRSTFTLoss
 
 
 class UnivNet(nn.Module):

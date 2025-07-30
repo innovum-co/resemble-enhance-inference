@@ -5,10 +5,10 @@ import torch
 from torch import Tensor, nn
 from torch.distributions import Beta
 
-from src.denoiser import load_denoiser
-from src.helpers import maybe, normalize_tensor
-from src.hparams import HParamsEnhancer
-from src.models import CFM, IRMAE, LCFM, MelSpectrogram, Normalizer, UnivNet
+from resemble_enhance_inference.denoiser import load_denoiser
+from resemble_enhance_inference.helpers import maybe, normalize_tensor
+from resemble_enhance_inference.hparams import HParamsEnhancer
+from resemble_enhance_inference.models import CFM, IRMAE, LCFM, MelSpectrogram, Normalizer, UnivNet
 
 
 class Enhancer(nn.Module):

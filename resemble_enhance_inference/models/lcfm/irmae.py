@@ -5,7 +5,7 @@ import torch.nn.functional as F
 from torch import Tensor
 from torch.nn.utils.parametrizations import weight_norm
 
-from src.models.normalizer import Normalizer
+from resemble_enhance_inference.models.normalizer import Normalizer
 
 
 @dataclass

@@ -3,7 +3,7 @@ import torch
 from torch import nn
 from torchaudio.transforms import MelSpectrogram as TorchMelSpectrogram
 
-from src.hparams import HParams
+from resemble_enhance_inference.hparams import HParams
 
 
 class MelSpectrogram(nn.Module):

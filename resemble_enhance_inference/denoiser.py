@@ -4,9 +4,9 @@ import torch
 import torch.nn.functional as F
 from torch import Tensor, nn
 
-from src.helpers import normalize_tensor
-from src.hparams import HParamsDenoiser
-from src.models import MelSpectrogram, UNet
+from resemble_enhance_inference.helpers import normalize_tensor
+from resemble_enhance_inference.hparams import HParamsDenoiser
+from resemble_enhance_inference.models import MelSpectrogram, UNet
 
 
 class Denoiser(nn.Module):

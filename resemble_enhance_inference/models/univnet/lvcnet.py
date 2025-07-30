@@ -5,7 +5,7 @@ import torch.nn.functional as F
 from torch import nn
 from torch.nn.utils.parametrizations import weight_norm
 
-from src.models.univnet.amp import AMPBlock
+from resemble_enhance_inference.models.univnet.amp import AMPBlock
 
 
 class KernelPredictor(nn.Module):

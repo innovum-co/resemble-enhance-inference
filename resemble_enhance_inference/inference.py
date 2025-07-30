@@ -8,9 +8,9 @@ from torch.nn.utils.parametrize import remove_parametrizations
 from torchaudio.functional import resample
 from torchaudio.transforms import MelSpectrogram as TorchMelSpectrogram
 
-from src.denoiser import Denoiser
-from src.enhancer import Enhancer
-from src.hparams import HParams, HParamsEnhancer
+from resemble_enhance_inference.denoiser import Denoiser
+from resemble_enhance_inference.enhancer import Enhancer
+from resemble_enhance_inference.hparams import HParams, HParamsEnhancer
 
 
 @torch.inference_mode()

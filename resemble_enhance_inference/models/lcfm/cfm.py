@@ -8,7 +8,7 @@ import torch
 import torch.nn.functional as F
 from torch import Tensor, nn
 
-from src.models.lcfm.wn import WN
+from resemble_enhance_inference.models.lcfm.wn import WN
 
 
 class VelocityField(Protocol):

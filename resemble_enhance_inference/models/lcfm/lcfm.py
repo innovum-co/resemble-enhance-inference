@@ -4,8 +4,8 @@ import torch
 import torch.nn as nn
 from torch import Tensor
 
-from src.models.lcfm.cfm import CFM
-from src.models.lcfm.irmae import IRMAE, IRMAEOutput
+from resemble_enhance_inference.models.lcfm.cfm import CFM
+from resemble_enhance_inference.models.lcfm.irmae import IRMAE, IRMAEOutput
 
 
 def freeze_(module):

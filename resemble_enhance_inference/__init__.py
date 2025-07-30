@@ -1,4 +1,4 @@
-from src.inference import (
+from resemble_enhance_inference.inference import (
     Denoiser,
     Enhancer,
     denoise,

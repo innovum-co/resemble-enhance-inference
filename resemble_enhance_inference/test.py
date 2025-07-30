@@ -2,7 +2,7 @@ from pathlib import Path
 
 import torchaudio
 
-from src.inference import denoise, enhance
+from resemble_enhance_inference.inference import denoise, enhance
 
 if __name__ == "__main__":
     noisy_path = Path("data/audio.wav")

@@ -8,7 +8,7 @@ import torch
 import torch.nn.functional as F
 from torch import nn
 
-from src.hparams import HParamsEnhancer
+from resemble_enhance_inference.hparams import HParamsEnhancer
 
 
 def _make_stft_cfg(hop_length, win_length=None):
