@@ -1,2 +1,3 @@
 # resemble-enhance-inference
-Inference part of resemble-enhance repository
+
+Inference part of [Resemble Enhance](https://github.com/resemble-ai/resemble-enhance/)

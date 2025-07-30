@@ -1,0 +1,57 @@
+[tool.poetry]
+name = "resemble-enhance-inference"
+version = "0.1.0"
+description = ""
+authors = []
+readme = "README.md"
+packages = [ { include = "src" } ]
+
+[tool.poetry.dependencies]
+python = "~3.12"
+librosa = "^0.11.0"
+numpy = ">=1.26.4"
+omegaconf = ">=2.3.0"
+scipy = ">=1.11.4"
+soundfile = "^0.13.1"
+torch = "^2.6.0"
+torchaudio = "^2.6.0"
+
+[tool.poetry.group.dev.dependencies]
+autoflake = "^2.3.1"
+black = "^24.10.0"
+flake8 = "^7.1.1"
+flake8-pyproject = "^1.2.3"
+isort = "^5.13.2"
+pre-commit = "^4.0.1"
+
+[tool.flake8]
+# https://black.readthedocs.io/en/stable/guides/using_black_with_other_tools.html#minimal-configuration
+max-line-length = 119
+ignore = ['E203', 'E701', 'W503']
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+include = '\.pyi?$'
+exclude = '''
+/(
+    \.git
+  | \.hg
+  | \.mypy_cache
+  | \.tox
+  | \.venv
+  | _build
+  | buck-out
+  | build
+  | dist
+)/
+'''
+
+[tool.isort]
+profile = "black"
+
+[tool.mypy]
+ignore_missing_imports = true
